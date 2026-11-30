@@ -1,4 +1,4 @@
-import { gallery } from '@/data/images'
+import { gallery, SAMPLE_PHOTOS } from '@/data/images'
 import { FadeImage } from './FadeImage'
 
 const STEPS = [
@@ -66,6 +66,9 @@ export function Gallery() {
             </li>
           ))}
         </ul>
+        {SAMPLE_PHOTOS && (
+          <p className="caption mt-8">Sample photographs, shown until the studio adds its own work.</p>
+        )}
       </div>
     </section>
   )

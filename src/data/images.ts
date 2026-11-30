@@ -77,3 +77,10 @@ export const gallery: Array<Photo & { caption: string }> = [
     caption: 'First dance in the field',
   },
 ]
+
+/**
+ * The photographs that ship with this template are SAMPLES (Unsplash License; credits in README.md),
+ * not the studio's own work. While this is true, the gallery says so in a quiet caption.
+ * Replace the files with your own photographs, then set it to false.
+ */
+export const SAMPLE_PHOTOS = true

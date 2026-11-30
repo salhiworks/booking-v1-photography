@@ -84,7 +84,8 @@ The database is the source of truth; the website follows the same rules.
 
 Keep the copy honest: don't add reviews, ratings, awards, credentials or statistics you can't
 back up. Replace the sample photographs with your own work before you launch: visitors will read
-the gallery as yours.
+the gallery as yours. Until you do, the gallery shows a small "Sample photographs" caption; once your own
+photos are in `public/images`, set `SAMPLE_PHOTOS` to `false` in `src/data/images.ts`.
 
 ## Privacy
 
