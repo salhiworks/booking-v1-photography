@@ -8,11 +8,11 @@ const STEPS = [
   },
   {
     title: 'An unhurried session',
-    body: 'No stiff poses. We give simple direction, leave room for real moments and take breaks whenever you need one.',
+    body: 'The session follows the plan you agreed together. Ask for a pause whenever you need one.',
   },
   {
-    title: 'You choose your favourites',
-    body: 'Afterwards you see a selection of edited photographs and pick the ones you want to keep.',
+    title: 'Your photographs',
+    body: 'After the session, the studio explains how and when you receive your photographs.',
   },
 ]
 
@@ -32,8 +32,8 @@ export function Gallery() {
               Quiet sessions, honest pictures
             </h2>
             <p className="mt-5 max-w-[30rem] text-[17px] leading-relaxed text-ink-muted">
-              We photograph people as they are, with the people and the work they love. A session is planned around good
-              light and plenty of time, so it feels like an afternoon together rather than a performance.
+              We photograph people as they are, with the people and the work they love. Every session is planned with
+              you first, so you know what to expect on the day.
             </p>
           </div>
           <ol className="grid grid-cols-1 gap-8 sm:grid-cols-3 sm:gap-6 lg:col-span-7 lg:pt-10">

@@ -48,7 +48,7 @@ export function Hero() {
               {title}
             </h1>
             <p className="mt-4 max-w-[28rem] text-[16px] leading-relaxed text-ink sm:text-[18px]">
-              Photographs of the people and the work you care about, made in natural light. Choose a session and
+              Photographs of the people and the work you care about. Choose a session and
               request a time that suits you.
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
